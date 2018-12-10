@@ -1,4 +1,3 @@
-Welcome to the roboticsfunding-log wiki!  
 Necessary setup info is written down on this page.  
 
 You should have a mongodb set-up:  
